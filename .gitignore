@@ -1,0 +1,12 @@
+# Ignore zip archives
+*.zip
+
+# Ignore network capture files
+*.pcapng
+*.pcap
+
+# Ignore scratch/temp folders
+scratch/
+
+# Ignore logs
+*.log
